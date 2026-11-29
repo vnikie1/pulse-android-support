@@ -23,7 +23,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Pulse Insights for Android phones and Wear OS watches · Last updated: 13 November 2026</p>
+<p class="meta">Pulse Insights for Android phones and Wear OS watches · Last updated: 29 November 2026</p>
 
 <p class="summary">In short: Pulse has no accounts, no analytics and no ads, and we don't receive,
 sell or share your data. Your health data is read and kept on your own devices. What leaves them is
@@ -38,7 +38,8 @@ than 30 days. It uses them only to show you your trends, in the app and in repor
 create.</p>
 <p>Pulse writes to Health Connect the workouts you record with the Pulse app on your watch: the
 session, its route, distance, calories, heart rate, steps and elevation. The watch hands each workout
-to the Pulse app on your phone, which saves it to Health Connect.</p>
+to the Pulse app on your phone, which saves it to Health Connect. It also writes the workouts you
+record on your phone itself, as the next section describes.</p>
 <p>If you choose Profile › Import from iPhone and pick a file made by Pulse Insights on your iPhone,
 Pulse also writes what that file holds: your workouts with their routes, distance, calories and heart
 rate, and your steps, distance, active calories, sleep and VO₂ Max, marked as coming from your Apple
@@ -50,6 +51,23 @@ from backups and deleted with Profile › Delete Account.</p>
 <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect
 Permissions policy</a>, including its Limited Use requirements: it is used only to provide the
 features you see, never for advertising, never sold, and never read by people.</p>
+
+<h2>Recording a workout on your phone</h2>
+<p>When you record a walk, run, hike or ride with Pulse on your phone (Start Workout), Pulse uses your
+phone's location, with your permission, to draw the workout's route and measure its distance. It uses
+location only while the recording screen is open and while a workout is under way, when a notification
+shows the workout and keeps it recording with your phone locked; never in the background otherwise.
+Indoors, or without precise location, it counts your steps with your phone's step counter (the physical
+activity permission) to measure the distance instead. It works out the workout's active calories from
+its speed and climb and the weight in your profile.</p>
+<p>With Pulse on a Wear OS watch on your wrist, and Watch heart rate switched on, Pulse opens on the watch
+when the workout starts and the watch measures your heart rate for it. Each reading goes from the watch to
+your phone over the Wear OS connection between them, and the watch keeps nothing of it. It stops when the
+workout ends, when you stop it on the watch, or if the watch stops hearing from your phone.</p>
+<p>While a workout records, it is kept in a file on your phone so that it isn't lost if Android closes
+Pulse. The file is excluded from backups and deleted once you save or discard the workout. When you save
+it, Pulse writes it to Health Connect: the session, its route, distance, calories, steps, elevation and
+the watch's heart rate. Nothing about it is sent anywhere else.</p>
 
 <h2>Your watch</h2>
 <p>While you record a workout, the watch reads your heart rate and what it measures of the effort
@@ -65,8 +83,9 @@ relay this exchange between them, end-to-end encrypted.</p>
 
 <h2>Interval timers</h2>
 <p>On Android 14 and 15, your phone asks for the physical activity permission when you start an interval
-timer, because Android keeps a timer running with the screen off only with it. Pulse reads nothing with
-this permission. If you refuse, the timer still runs, with the screen kept on.</p>
+timer, because Android keeps a timer running with the screen off only with it. A timer reads nothing with
+this permission; Pulse uses it only to count your steps while you record a workout on your phone. If you
+refuse, the timer still runs, with the screen kept on.</p>
 
 <h2>Maps</h2>
 <p>A workout's map on your phone is shown with the Google Maps SDK, under
@@ -81,7 +100,8 @@ uses these to run and improve its services. They go straight to Google and never
 
 <h2>Information you enter</h2>
 <p>Your name, an optional email address for reports, and optionally your height, weight and birth date
-(used to estimate your heart-rate zones) are stored on your phone. With your ring goals, your settings
+(used to estimate your heart-rate zones, and a workout recorded on your phone's calories and, from its
+steps, its distance) are stored on your phone. With your ring goals, your settings
 and your interval timers, they are included in your phone's Android backup, which is kept in your own
 Google account under its own terms. Your health data is never included.</p>
 
